@@ -37,7 +37,7 @@ config.set('pmbootstrap', 'build_pkgs_on_install', 'False')
 with open(sys.argv[2], 'w') as stream: config.write(stream)
 CONFIG
 fi
-pmb build "$@" mesa libcamera linux-samsung-gtanotexlwifi u-boot-samsung-gtanotexlwifi firmware-samsung-gtanotexlwifi device-samsung-gtanotexlwifi
+pmb build --arch aarch64 "$@" mesa libcamera linux-samsung-gtanotexlwifi u-boot-samsung-gtanotexlwifi firmware-samsung-gtanotexlwifi device-samsung-gtanotexlwifi
 pmb install --no-sparse
 pmb export --no-install "$TOP/out/export"
 cp -L "$TOP/out/export/samsung-gtanotexlwifi.img" "$TOP/out/rootfs-p580.img.part"
